@@ -131,11 +131,13 @@ datos2['DEBE'] = 0
 datos2['HABER'] = 0
 ```
 <h3>9) Anexo los datos del año actual con los datos de los años anteriores</h3>
+
 ```python
 frames = datos2.append(datos)
 df = pd.DataFrame(frames)
 ```
 <h3>10) De la columna Fecha extraemos el mes</h3>
+
 ```python
 df['FECHA'] = pd.DatetimeIndex(df['FECHA']).month
 ```
@@ -143,6 +145,7 @@ df['FECHA'] = pd.DatetimeIndex(df['FECHA']).month
 
 
 <h3>11) Clasificamos, agrupamos y sumamos con la función 'pivot_table'</h3>
+
 ```python
 df = pd.pivot_table(df,
                     index = ["CUENTA", "TIPO", "NOMBRECCOSTO"],
@@ -153,13 +156,14 @@ df = pd.pivot_table(df,
                     margins = True
                     )
 
-columns = {'sum': 'CUENTAS RELACIONADAS AL RUT', 'SALDO': 'Saldo Mensual', 1: 'Ene', 2: 'Feb', 3: 'Mar',4: 'Abr', 5: 'May', 6: 'Jun',7: 'Jul', 8: 'Ago', 9: 'Sep', 10: 'Oct', 11: 'Nov',12: 'Dic', 'All': 'Acumulado'}
+columns = {'sum': 'Costos / Ingresos Relacionados al Banco', 'SALDO': 'Saldo Mensual', 1: 'Ene', 2: 'Feb', 3: 'Mar',4: 'Abr', 5: 'May', 6: 'Jun',7: 'Jul', 8: 'Ago', 9: 'Sep', 10: 'Oct', 11: 'Nov',12: 'Dic', 'All': 'Acumulado'}
 index = {'All': ' Total'}
 
 x = df.rename(columns=columns, index=index)
 x.style.format("{:,.0f}")
 ```
 <h3>12) Exportar información a formato Excel.</h3>
+
 ```python
 writer = pd.ExcelWriter('coch_Banco_CON_Centro_de_Costos ELIMINAR.xlsx', engine='xlsxwriter')
 x.to_excel(writer, sheet_name='Tabla Dinamica')
