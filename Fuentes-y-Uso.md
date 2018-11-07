@@ -26,7 +26,7 @@ Saludos,
 Sin vueltas, vamos al grano.
 
 <h3>¿QUÉ se quiere hacer?</h3>
-Teniendo como input la estructura del libro mayor con los registros contables de los últimos 5 años, se busca responder las siguientes preguntas:
+Teniendo como input la estructura del libro mayor con los registros contables de los últimos 5 años (219.600 registros), se busca responder las siguientes preguntas:<br>
 
 ¿Qué tipo de gastos está financiando el banco?<br>
 ¿Qué tipo de ingresos tiene ese banco?<br>
@@ -34,6 +34,7 @@ Teniendo como input la estructura del libro mayor con los registros contables de
 ¿Cuál es el saldo mensual?<br>
 ¿Cuál es la sumatoria por cada ítem?
 
+Tiempo de ejecución: 1,5 segundos
 
 <h3>¿POR QUÉ se quiere hacer?</h3>
 Permite ver el empleo de fondos que ha hecho la empresa (en este caso 1 banco) y la forma en que esas utilizaciones fueron financiadas.
@@ -165,8 +166,8 @@ x.style.format("{:,.0f}")
 <h3>12) Exportar información a formato Excel.</h3>
 
 ```python
-writer = pd.ExcelWriter('coch_Banco_CON_Centro_de_Costos ELIMINAR.xlsx', engine='xlsxwriter')
-x.to_excel(writer, sheet_name='Tabla Dinamica')
+writer = pd.ExcelWriter('Fuentes y uso de fondos.xlsx', engine='xlsxwriter')
+x.to_excel(writer, sheet_name='Pandas')
 writer.save()
 ```
 
