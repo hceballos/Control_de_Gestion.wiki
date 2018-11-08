@@ -26,7 +26,7 @@ Saludos,
 Sin vueltas, vamos al grano.
 
 <h3>¿QUÉ se quiere hacer?</h3>
-Teniendo como input la estructura del libro mayor con los registros contables de los últimos 5 años (219.600 registros), se busca responder las siguientes preguntas:<br>
+Teniendo como input la estructura del libro mayor con los registros contables de los últimos 5 años (219.600 registros), se busca responder las siguientes preguntas:<br><br>
 
 ¿Qué tipo de gastos está financiando el banco?<br>
 ¿Qué tipo de ingresos tiene ese banco?<br>
@@ -34,7 +34,7 @@ Teniendo como input la estructura del libro mayor con los registros contables de
 ¿Cuál es el saldo mensual?<br>
 ¿Cuál es la sumatoria por cada ítem?
 
-Tiempo de ejecución: 1,5 segundos
+**Tiempo de ejecución: 1,5 segundos**
 
 <h3>¿POR QUÉ se quiere hacer?</h3>
 Permite ver el empleo de fondos que ha hecho la empresa (en este caso 1 banco) y la forma en que esas utilizaciones fueron financiadas.
@@ -46,7 +46,6 @@ METAS<br>
 
 <h3>¿CÓMO se va hacer?</h3>
 En esta ocasión utilizaremos la biblioteca pandas, ya que proporciona su función “pivot_table”, similar a tablas dinámicas de Excel.<br>
-Este artículo se centrará en explicar la función de panda pivot_table y cómo usarla para el análisis de datos.
 
 <h3>¿A QUIÉNES va dirigido?</h3>
 Esta guía está dirigida a todos aquellos contadores y profesionales en general que buscan ampliar sus conocimientos sobre el manejo de grandes volúmenes de información, generar información util y aumentar el rendimiento del trabajo diario.
@@ -174,7 +173,7 @@ writer.save()
 
 <h3>Código Completo:</h3>
 
-El código también está disponible [Aquí](https://bit.ly/2qjDtSq) . <br>
+El código también está disponible [Aquí](https://bit.ly/2QtBpTs) . <br>
 Siéntete libre de descargar y utilizar mi contenido.<br>
 
 <h3>Resultado en Excel:</h3>
