@@ -179,6 +179,6 @@ Siéntete libre de descargar y utilizar mi contenido.<br>
 <h3>Resultado en Excel:</h3>
 
 ![](https://github.com/hceballos/Control_de_Gestion/blob/master/Fuentes_y_uso/foto1.png)
-
+**Tiempo de ejecución: 1,5 segundos**
 
 <h3>NOTA: </h3>Los datos presentados en esta guía han sido modificados para mantener la privacidad de la fuente y ser de uso exclusivo pedagógico.
