@@ -178,8 +178,7 @@ Siéntete libre de descargar y utilizar mi contenido.<br>
 
 <h3>Resultado en Excel:</h3>
 
-![](https://raw.githubusercontent.com/hceballos/Contador-Auditor/master/Comparaci%C3%B3n_de_cuentas_contables/shotExcel.png)
+![](https://github.com/hceballos/Control_de_Gestion/blob/master/Fuentes_y_uso/foto1.png)
 
-<h3>Resultado en Html:</h3>
 
-![](https://raw.githubusercontent.com/hceballos/Contador-Auditor/master/Comparaci%C3%B3n_de_cuentas_contables/shotHtml.png)
+<h3>NOTA: </h3>Los datos presentados en esta guía han sido modificados para mantener la privacidad de la fuente y ser de uso exclusivo pedagógico.
